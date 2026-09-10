@@ -26,7 +26,9 @@ redirect_from:
     <span><strong>WHU</strong> Top 5%</span>
     <span><strong>ByteDance</strong> Research Intern</span>
   </div>
-  <model-viewer class="hero-mech-trick" src="{{ site.baseurl }}/models/mech-pilot.glb" alt="Interactive 3D mech pilot" camera-controls disable-pan auto-rotate auto-rotate-delay="900" rotation-per-second="10deg" interaction-prompt="none" shadow-intensity="1" shadow-softness=".85" exposure="1.05" tone-mapping="neutral"></model-viewer>
+  <model-viewer class="hero-mech-trick" src="{{ site.baseurl }}/models/gundam-boxer.glb" alt="Interactive 3D Gundam boxing robot" camera-controls disable-pan auto-rotate auto-rotate-delay="900" rotation-per-second="10deg" interaction-prompt="none" shadow-intensity="1" shadow-softness=".85" exposure="1.05" tone-mapping="neutral" autoplay animation-name="idle" animation-crossfade-duration="180" data-idle-animation="idle" data-action-animation="boxing_combo" data-action-label="Boxing combo" data-busy-label="Punching…">
+    <button class="hero-mech-action" type="button" aria-label="Play the boxing combo" hidden>Boxing combo</button>
+  </model-viewer>
 </section>
 
 ## About Me

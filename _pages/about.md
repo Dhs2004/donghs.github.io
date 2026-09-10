@@ -20,7 +20,9 @@ author_profile: true
     <span><strong>WHU</strong> Top 5%</span>
     <span><strong>ByteDance</strong> 算法实习</span>
   </div>
-  <model-viewer class="hero-mech-trick" src="{{ site.baseurl }}/models/mech-pilot.glb" alt="可交互的机甲驾驶员三维模型" camera-controls disable-pan auto-rotate auto-rotate-delay="900" rotation-per-second="10deg" interaction-prompt="none" shadow-intensity="1" shadow-softness=".85" exposure="1.05" tone-mapping="neutral"></model-viewer>
+  <model-viewer class="hero-mech-trick" src="{{ site.baseurl }}/models/gundam-boxer.glb" alt="可交互的高达拳击机器人三维模型" camera-controls disable-pan auto-rotate auto-rotate-delay="900" rotation-per-second="10deg" interaction-prompt="none" shadow-intensity="1" shadow-softness=".85" exposure="1.05" tone-mapping="neutral" autoplay animation-name="idle" animation-crossfade-duration="180" data-idle-animation="idle" data-action-animation="boxing_combo" data-action-label="拳击连招" data-busy-label="连招中…">
+    <button class="hero-mech-action" type="button" aria-label="播放拳击连招" hidden>拳击连招</button>
+  </model-viewer>
 </section>
 
 ## About Me
