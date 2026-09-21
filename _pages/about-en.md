@@ -43,6 +43,7 @@ I am open to research and engineering collaborations in post-training, Agent RL,
 
 ## 🔥 News
 
+- **2026.09** — Honored to serve as a reviewer for ICLR 2027.
 - **2026.08** — DEPPO was accepted to the EMNLP 2026 Main Conference.
 - **2026.06** — Joined Douyin Live at ByteDance to work on post-training for Image2Three.js generation, including SFT, reward modeling, preference optimization, and reinforcement learning.
 - **2025.10** — Placed third in the MARS2 2025 Visual Geo-localization in Real-world Scenarios Challenge.
