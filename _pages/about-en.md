@@ -154,7 +154,7 @@ I am open to research and engineering collaborations in post-training, Agent RL,
 
 ## 📖 Education
 
-- **University of Science and Technology of China (USTC)**, School of Computer Science and Technology, Ph.D. student.
+- **University of Science and Technology of China (USTC)**, School of Computer Science and Technology, Ph.D. student, Sep 2026 — Present.
 - **Wuhan University**, School of Computer Science, B.Eng. in Computer Science and Technology, Sep 2022 — Jun 2026, Wuhan.
   - Mentored by Prof. Zhigang Tu.
   - GPA 3.91/4.00, Top 5%.
