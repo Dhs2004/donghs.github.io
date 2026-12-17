@@ -43,7 +43,7 @@ author_profile: true
 - **2026.12** — 加入**蚂蚁技术研究院**，研究大语言模型的递归自我改进（RSI）。
 - **2026.12** — SkillG 被 **AAAI 2027** 录用。
 - **2026.09** — 很荣幸担任 ICLR 2027 审稿人。
-- **2026.08** — DEPPO 被 EMNLP 2026 Main Conference 接收
+- **2026.08** — DEPPO 被 **EMNLP 2026** Main Conference 接收
 - **2026.06** — 加入字节跳动抖音直播部门，开展 Image2Three.js 生成模型后训练，覆盖 SFT、质量建模、偏好优化与强化学习。
 - **2025.10** — 获得 MARS2 2025 现实场景视觉定位（VG-RS）挑战赛第三名。
 - **2025.08** — 加入 TeleAI 视觉理解研发中心实习，参与 TeleMM-2.0-Thinking 的训练迭代。
