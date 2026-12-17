@@ -18,7 +18,7 @@ author_profile: true
   <div class="intro-facts">
     <span><strong>Research</strong> Agentic RL</span>
     <span><strong>WHU</strong> Top 5%</span>
-    <span><strong>ByteDance</strong> 算法实习</span>
+    <span><strong>蚂蚁技术研究院</strong> RSI</span>
   </div>
   <model-viewer class="hero-mech-trick" src="{{ site.baseurl }}/models/gundam-boxer.glb" alt="可交互的高达拳击机器人三维模型" camera-controls disable-pan auto-rotate auto-rotate-delay="900" rotation-per-second="10deg" interaction-prompt="none" shadow-intensity="1" shadow-softness=".85" exposure="1.05" tone-mapping="neutral" autoplay animation-name="idle" animation-crossfade-duration="180" data-idle-animation="idle" data-action-animation="boxing_combo" data-action-label="拳击连招" data-busy-label="连招中…">
     <button class="hero-mech-action" type="button" aria-label="播放拳击连招" hidden>拳击连招</button>
@@ -27,7 +27,7 @@ author_profile: true
 
 ## About Me
 
-你好，我是 **董浩森（Haosen Dong）**，目前在字节跳动抖音直播部门担任大模型算法实习生。我毕业于[武汉大学](https://www.whu.edu.cn/)计算机学院，获得计算机科学与技术工学学士学位，GPA **3.91/4.00（Top 5%）**。
+你好，我是 **董浩森（Haosen Dong）**，目前在**蚂蚁技术研究院**实习，研究大语言模型的递归自我改进（RSI）。我毕业于[武汉大学](https://www.whu.edu.cn/)计算机学院，获得计算机科学与技术工学学士学位，GPA **3.91/4.00（Top 5%）**。
 
 我的研究兴趣集中在 **Agentic Reinforcement Learning、Multimodal Large Language Models 和 3D Generation**。我尤其关注稀疏奖励下的长程信用分配、外部技能内化、多模态推理一致性，以及如何构造真正符合人类偏好的奖励信号。
 
@@ -37,6 +37,8 @@ author_profile: true
 
 ## 🔥 News
 
+- **2026.12** — [EGAS](#egas) 被 **ICLR 2027** 录用。
+- **2026.12** — 加入**蚂蚁技术研究院**，研究大语言模型的递归自我改进（RSI）。
 - **2026.12** — SkillG 被 **AAAI 2027** 录用。
 - **2026.09** — 很荣幸担任 ICLR 2027 审稿人。
 - **2026.08** — DEPPO 被 EMNLP 2026 Main Conference 接收
@@ -50,49 +52,50 @@ author_profile: true
 
 ## 📝 Selected Research
 
-<div class="research-card has-figure">
-  <div class="research-figure"><img src="{{ site.baseurl }}/images/ded-net-method.png" alt="DED-Net 方法流程图" loading="lazy" /></div>
-  <div class="research-copy">
-    <div class="publication-meta"><span class="venue-badge">The Visual Computer</span><span>First Author · 2025</span></div>
-    <h3>DED-Net: Multi-Scale Fusion and Illumination-Guided Enhancement for Low-Light Image Restoration</h3>
-    <p><strong>Haosen Dong</strong>, Shihao Cheng, Tianyou Fang, Jin Chen, Zhigang Tu</p>
-    <p>以多尺度图像特征增强模块估计光照信息，并通过照明引导恢复模块建模不同照明区域间的非局部交互，在控制计算成本的同时提升低光图像的细节恢复质量。</p>
-    <p class="paper-links"><a href="https://doi.org/10.1007/s00371-025-03924-7">Paper</a> · <a href="https://github.com/Dhs2004/DED-Net">Code</a></p>
-    <div class="metric-row"><span>JCR Q2</span><span>IF 3.0</span><span>SCI 3区</span><span>LOLv1 PSNR 25.87</span></div>
-  </div>
-</div>
+<small>* 共同第一作者 · † 通讯作者</small>
 
-<div class="research-card has-figure">
-  <div class="research-figure"><img src="{{ site.baseurl }}/images/deppo-method.png" alt="DEPPO 双经验池策略优化方法总览图" loading="lazy" /></div>
+<div class="research-card has-figure" id="egas">
+  <div class="research-figure"><a href="{{ site.baseurl }}/images/egas-method.webp"><img src="{{ site.baseurl }}/images/egas-method.webp" alt="EGAS 利用经验池选择动作并训练策略的方法图" loading="lazy" /></a></div>
   <div class="research-copy">
-    <div class="publication-meta"><span class="venue-badge venue-badge--accepted">EMNLP 2026 Main Conference</span><span>First Author · Accepted</span></div>
-    <h3>DEPPO: Dual Experience Pool Policy Optimization for Long-Horizon Agentic RL</h3>
-    <p><strong>董浩森</strong> 等</p>
-    <p>提出成功/失败双经验池，在无需 Critic 或过程监督的情况下进行 step-level 信用分配。在 Qwen2.5-7B 上，ALFWorld 平均成功率达到 <strong>95.7%</strong>，WebShop Score/Success 达到 <strong>90.1/84.3</strong>。</p>
-    <p class="paper-links"><a href="{{ site.baseurl }}/files/DEPPO.pdf">Paper</a></p>
-    <div class="metric-row"><span>ALFWorld 95.7</span><span>WebShop +9.1</span><span>OA 3.5 · Meta 3.5</span></div>
-  </div>
-</div>
-
-<div class="research-card has-figure">
-  <div class="research-figure"><img src="{{ site.baseurl }}/images/skilld-method.png" alt="SkillD 难度感知技能对比强化学习方法图" loading="lazy" /></div>
-  <div class="research-copy">
-    <div class="publication-meta"><span class="venue-badge venue-badge--submission">AAAI</span><span>First Author · Submitted</span></div>
-    <h3>SkillD: Difficulty-Aware Skill-Contrastive Reinforcement Learning for Multi-Step LLM Agents</h3>
-    <p><strong>Haosen Dong</strong> et al.</p>
-    <p>根据近期 rollout 成功率将任务动态路由为困难、中等与简单三类：困难任务强化 Skill 引导探索，中等任务促进技能内化，简单任务使用标准强化学习；同时以 step-level skill influence gap 对关键动作进行对比式优势加权。</p>
-    <div class="metric-row"><span>ALFWorld 86.7</span><span>Search-QA 45.2</span><span>WebShop 69.9</span><span>3B / 7B</span></div>
+    <div class="publication-meta"><span class="venue-badge venue-badge--accepted">ICLR 2027</span><span>共同第一作者 · 已录用</span></div>
+    <h3>Generate Multiple Actions, Execute One: Experience-Guided Action Selection for LLM Agent Reinforcement Learning</h3>
+    <p>EGAS 根据历史经验判断何时需要生成更多候选动作。智能体只执行其中一个动作，同时从其余候选动作中构造偏好对来训练策略。与 GiGPO 相比，EGAS 在三个环境中的任务成功率提高了 <strong>1.7–7.9 个百分点</strong>，达到 GiGPO 最佳表现所需的训练轨迹减少了 <strong>7.3%–25.0%</strong>。</p>
+    <div class="metric-row"><span>EGAS</span><span>ALFWorld</span><span>WebShop</span><span>Sokoban</span></div>
   </div>
 </div>
 
 <div class="research-card has-figure">
   <div class="research-figure"><img src="{{ site.baseurl }}/images/skillg-method.png" alt="SkillG Skill-Gap 引导强化学习方法图" loading="lazy" /></div>
   <div class="research-copy">
-    <div class="publication-meta"><span class="venue-badge venue-badge--accepted">AAAI 2027</span><span>First Author · Accepted</span></div>
+    <div class="publication-meta"><span class="venue-badge venue-badge--accepted">AAAI 2027</span><span>第一作者 · 已录用</span></div>
     <h3>SkillG: Skill-Gap Guided Reinforcement Learning for Skill-Free Long-Horizon Language Agents</h3>
     <p><strong>Haosen Dong</strong> et al.</p>
     <p>通过同一动作在有 Skill 与无 Skill 上下文中的 token-mean log-probability 差异度量 step-level 依赖，并结合正向 gap 信用分配与“预热—自适应削减—无技能冷却”课程学习，将技能引导探索迁移为无技能执行能力。</p>
     <div class="metric-row"><span>ALFWorld</span><span>Search-QA</span><span>WebShop</span><span>Skill-Free Evaluation</span></div>
+  </div>
+</div>
+
+<div class="research-card has-figure">
+  <div class="research-figure"><img src="{{ site.baseurl }}/images/deppo-method.png" alt="DEPPO 双经验池策略优化方法总览图" loading="lazy" /></div>
+  <div class="research-copy">
+    <div class="publication-meta"><span class="venue-badge venue-badge--accepted">EMNLP 2026 Main Conference</span><span>共同第一作者 · 已录用</span></div>
+    <h3>DEPPO: Dual Experience Pool Policy Optimization for Long-Horizon Reinforcement Learning</h3>
+    <p><strong>Haosen Dong</strong><sup>*</sup>, Jiaxin Guo<sup>*</sup>, Muyang Yan, Ye Yuan, Mengxi Jia<sup>†</sup>, Hao Sun<sup>†</sup></p>
+    <p>提出成功/失败双经验池，在无需 Critic 或过程监督的情况下进行 step-level 信用分配。在 Qwen2.5-7B 上，ALFWorld 平均成功率达到 <strong>95.7%</strong>，WebShop Score/Success 达到 <strong>90.1/84.3</strong>。</p>
+    <p class="paper-links"><a href="https://aclanthology.org/2026.emnlp-main.1333/">Paper</a></p>
+    <div class="metric-row"><span>ALFWorld 95.7</span><span>WebShop +9.1</span><span>OA 3.5 · Meta 3.5</span></div>
+  </div>
+</div>
+
+<div class="research-card has-figure">
+  <div class="research-figure"><img src="{{ site.baseurl }}/images/ded-net-method.png" alt="DED-Net 方法流程图" loading="lazy" /></div>
+  <div class="research-copy">
+    <div class="publication-meta"><span class="venue-badge">The Visual Computer</span><span>共同第一作者 · 2025</span></div>
+    <h3>DED-Net: Multi-Scale Fusion and Illumination-Guided Enhancement for Low-Light Image Restoration</h3>
+    <p><strong>Haosen Dong</strong><sup>*</sup>, Shihao Cheng<sup>*</sup>, Tianyou Fang, Jin Chen, Zhigang Tu<sup>†</sup></p>
+    <p>以多尺度图像特征增强模块估计光照信息，并通过照明引导恢复模块建模不同照明区域间的非局部交互，在控制计算成本的同时提升低光图像的细节恢复质量。</p>
+    <p class="paper-links"><a href="https://doi.org/10.1007/s00371-025-03924-7">Paper</a> · <a href="https://github.com/Dhs2004/DED-Net">Code</a></p>
+    <div class="metric-row"><span>JCR Q2</span><span>IF 3.0</span><span>SCI 3区</span><span>LOLv1 PSNR 25.87</span></div>
   </div>
 </div>
 
@@ -102,9 +105,20 @@ author_profile: true
 
 <div class="timeline-item">
   <div class="experience-header">
+    <div class="company-logo"><img src="{{ site.baseurl }}/images/ant-research.png" alt="蚂蚁技术研究院" width="60" height="60" loading="lazy" /></div>
+    <div class="experience-heading"><h3>蚂蚁集团 · 蚂蚁技术研究院</h3><p class="role">研究实习生</p></div>
+    <div class="timeline-date">2026.12 — 至今</div>
+  </div>
+  <ul>
+    <li>研究大语言模型的<strong>递归自我改进（Recursive Self-Improvement，RSI）</strong>。</li>
+  </ul>
+</div>
+
+<div class="timeline-item">
+  <div class="experience-header">
     <div class="company-logo company-logo--bytedance"><img src="{{ site.baseurl }}/images/bytedance-logo.png" alt="字节跳动 ByteDance Logo" loading="lazy" /></div>
     <div class="experience-heading"><h3>字节跳动 · 抖音直播部门</h3><p class="role">大模型算法实习生 · 北京</p><p class="mentor">指导老师：邓诗弘老师</p></div>
-    <div class="timeline-date">2026.06 — 至今</div>
+    <div class="timeline-date">2026.06 — 2026.12</div>
   </div>
   <ul>
     <li><strong>Image2Three.js 数据与 SFT：</strong>设计 Agent 数据生产管线，规模化构建 10 万+高质量模组样本；基于 ms-swift 开展 MTP-SFT 训练，提升复杂模组的结构理解与生成路径规划能力。</li>

@@ -24,7 +24,7 @@ redirect_from:
   <div class="intro-facts">
     <span><strong>Research</strong> Agentic RL</span>
     <span><strong>WHU</strong> Top 5%</span>
-    <span><strong>ByteDance</strong> Research Intern</span>
+    <span><strong>Ant Research</strong> RSI</span>
   </div>
   <model-viewer class="hero-mech-trick" src="{{ site.baseurl }}/models/gundam-boxer.glb" alt="Interactive 3D Gundam boxing robot" camera-controls disable-pan auto-rotate auto-rotate-delay="900" rotation-per-second="10deg" interaction-prompt="none" shadow-intensity="1" shadow-softness=".85" exposure="1.05" tone-mapping="neutral" autoplay animation-name="idle" animation-crossfade-duration="180" data-idle-animation="idle" data-action-animation="boxing_combo" data-action-label="Boxing combo" data-busy-label="Punching…">
     <button class="hero-mech-action" type="button" aria-label="Play the boxing combo" hidden>Boxing combo</button>
@@ -33,7 +33,7 @@ redirect_from:
 
 ## About Me
 
-I am **Haosen Dong**, currently a Large Language Model Algorithm Intern with Douyin Live at ByteDance. I received my B.Eng. in Computer Science and Technology from the School of Computer Science at [Wuhan University](https://www.whu.edu.cn/), with a GPA of **3.91/4.00 (Top 5%)**.
+I am **Haosen Dong**, a research intern at **Ant Research**, where I study recursive self-improvement (RSI) in large language models. I received my B.Eng. in Computer Science and Technology from the School of Computer Science at [Wuhan University](https://www.whu.edu.cn/), with a GPA of **3.91/4.00 (Top 5%)**.
 
 My research interests include **Agentic Reinforcement Learning, Multimodal Large Language Models, and 3D Generation**. I am particularly interested in long-horizon credit assignment under sparse rewards, external-skill internalization, consistent multimodal reasoning, and reward signals that better reflect human preferences.
 
@@ -43,6 +43,8 @@ I am open to research and engineering collaborations in post-training, Agent RL,
 
 ## 🔥 News
 
+- **2026.12** — [EGAS](#egas) was accepted to **ICLR 2027**.
+- **2026.12** — Joined **Ant Research** as a research intern working on recursive self-improvement (RSI).
 - **2026.12** — SkillG was accepted to **AAAI 2027**.
 - **2026.09** — Honored to serve as a reviewer for ICLR 2027.
 - **2026.08** — DEPPO was accepted to the EMNLP 2026 Main Conference.
@@ -56,38 +58,15 @@ I am open to research and engineering collaborations in post-training, Agent RL,
 
 ## 📝 Selected Research
 
-<div class="research-card has-figure">
-  <div class="research-figure"><img src="{{ site.baseurl }}/images/ded-net-method.png" alt="DED-Net method overview" loading="lazy" /></div>
-  <div class="research-copy">
-    <div class="publication-meta"><span class="venue-badge">The Visual Computer</span><span>First Author · 2025</span></div>
-    <h3>DED-Net: Multi-Scale Fusion and Illumination-Guided Enhancement for Low-Light Image Restoration</h3>
-    <p><strong>Haosen Dong</strong>, Shihao Cheng, Tianyou Fang, Jin Chen, Zhigang Tu</p>
-    <p>DED-Net estimates illumination through multi-scale feature enhancement and models non-local interactions across differently illuminated regions, improving detail restoration while maintaining practical computational cost.</p>
-    <p class="paper-links"><a href="https://doi.org/10.1007/s00371-025-03924-7">Paper</a> · <a href="https://github.com/Dhs2004/DED-Net">Code</a></p>
-    <div class="metric-row"><span>JCR Q2</span><span>IF 3.0</span><span>SCI Q3</span><span>LOLv1 PSNR 25.87</span></div>
-  </div>
-</div>
+<small>* Equal contribution · † Corresponding author</small>
 
-<div class="research-card has-figure">
-  <div class="research-figure"><img src="{{ site.baseurl }}/images/deppo-method.png" alt="DEPPO method overview" loading="lazy" /></div>
+<div class="research-card has-figure" id="egas">
+  <div class="research-figure"><a href="{{ site.baseurl }}/images/egas-method.webp"><img src="{{ site.baseurl }}/images/egas-method.webp" alt="EGAS action selection and policy learning with a shared experience pool" loading="lazy" /></a></div>
   <div class="research-copy">
-    <div class="publication-meta"><span class="venue-badge venue-badge--accepted">EMNLP 2026 Main Conference</span><span>First Author · Accepted</span></div>
-    <h3>DEPPO: Dual Experience Pool Policy Optimization for Long-Horizon Agentic RL</h3>
-    <p><strong>Haosen Dong</strong> et al.</p>
-    <p>DEPPO introduces dual successful and failed experience pools for step-level credit assignment without a critic or process supervision. With Qwen2.5-7B, it reaches <strong>95.7%</strong> average success on ALFWorld and <strong>90.1/84.3</strong> score/success on WebShop.</p>
-    <p class="paper-links"><a href="{{ site.baseurl }}/files/DEPPO.pdf">Paper</a></p>
-    <div class="metric-row"><span>ALFWorld 95.7</span><span>WebShop +9.1</span><span>OA 3.5 · Meta 3.5</span></div>
-  </div>
-</div>
-
-<div class="research-card has-figure">
-  <div class="research-figure"><img src="{{ site.baseurl }}/images/skilld-method.png" alt="SkillD method overview" loading="lazy" /></div>
-  <div class="research-copy">
-    <div class="publication-meta"><span class="venue-badge venue-badge--submission">AAAI</span><span>First Author · Submitted</span></div>
-    <h3>SkillD: Difficulty-Aware Skill-Contrastive Reinforcement Learning for Multi-Step LLM Agents</h3>
-    <p><strong>Haosen Dong</strong> et al.</p>
-    <p>SkillD dynamically routes tasks into hard, medium, and easy regimes using recent rollout success rates. It combines skill-guided exploration, skill internalization, standard RL, and step-level contrastive advantage weighting.</p>
-    <div class="metric-row"><span>ALFWorld 86.7</span><span>Search-QA 45.2</span><span>WebShop 69.9</span><span>3B / 7B</span></div>
+    <div class="publication-meta"><span class="venue-badge venue-badge--accepted">ICLR 2027</span><span>Co-first Author · Accepted</span></div>
+    <h3>Generate Multiple Actions, Execute One: Experience-Guided Action Selection for LLM Agent Reinforcement Learning</h3>
+    <p>EGAS uses past outcomes to decide when to generate more candidate actions. The agent executes only one and learns from the others through pairwise preferences. Across ALFWorld, WebShop, and Sokoban, EGAS improved success rates by <strong>1.7–7.9 percentage points</strong> over GiGPO and matched its best observed performance with <strong>7.3–25.0% fewer training trajectories</strong>.</p>
+    <div class="metric-row"><span>EGAS</span><span>ALFWorld</span><span>WebShop</span><span>Sokoban</span></div>
   </div>
 </div>
 
@@ -102,15 +81,50 @@ I am open to research and engineering collaborations in post-training, Agent RL,
   </div>
 </div>
 
+<div class="research-card has-figure">
+  <div class="research-figure"><img src="{{ site.baseurl }}/images/deppo-method.png" alt="DEPPO method overview" loading="lazy" /></div>
+  <div class="research-copy">
+    <div class="publication-meta"><span class="venue-badge venue-badge--accepted">EMNLP 2026 Main Conference</span><span>Co-first Author · Accepted</span></div>
+    <h3>DEPPO: Dual Experience Pool Policy Optimization for Long-Horizon Reinforcement Learning</h3>
+    <p><strong>Haosen Dong</strong><sup>*</sup>, Jiaxin Guo<sup>*</sup>, Muyang Yan, Ye Yuan, Mengxi Jia<sup>†</sup>, Hao Sun<sup>†</sup></p>
+    <p>DEPPO introduces dual successful and failed experience pools for step-level credit assignment without a critic or process supervision. With Qwen2.5-7B, it reaches <strong>95.7%</strong> average success on ALFWorld and <strong>90.1/84.3</strong> score/success on WebShop.</p>
+    <p class="paper-links"><a href="https://aclanthology.org/2026.emnlp-main.1333/">Paper</a></p>
+    <div class="metric-row"><span>ALFWorld 95.7</span><span>WebShop +9.1</span><span>OA 3.5 · Meta 3.5</span></div>
+  </div>
+</div>
+
+<div class="research-card has-figure">
+  <div class="research-figure"><img src="{{ site.baseurl }}/images/ded-net-method.png" alt="DED-Net method overview" loading="lazy" /></div>
+  <div class="research-copy">
+    <div class="publication-meta"><span class="venue-badge">The Visual Computer</span><span>Co-first Author · 2025</span></div>
+    <h3>DED-Net: Multi-Scale Fusion and Illumination-Guided Enhancement for Low-Light Image Restoration</h3>
+    <p><strong>Haosen Dong</strong><sup>*</sup>, Shihao Cheng<sup>*</sup>, Tianyou Fang, Jin Chen, Zhigang Tu<sup>†</sup></p>
+    <p>DED-Net estimates illumination through multi-scale feature enhancement and models non-local interactions across differently illuminated regions, improving detail restoration while maintaining practical computational cost.</p>
+    <p class="paper-links"><a href="https://doi.org/10.1007/s00371-025-03924-7">Paper</a> · <a href="https://github.com/Dhs2004/DED-Net">Code</a></p>
+    <div class="metric-row"><span>JCR Q2</span><span>IF 3.0</span><span>SCI Q3</span><span>LOLv1 PSNR 25.87</span></div>
+  </div>
+</div>
+
 <span class="anchor" id="experience"></span>
 
 ## 💻 Experience
 
 <div class="timeline-item">
   <div class="experience-header">
+    <div class="company-logo"><img src="{{ site.baseurl }}/images/ant-research.png" alt="Ant Research" width="60" height="60" loading="lazy" /></div>
+    <div class="experience-heading"><h3>Ant Group · Ant Research</h3><p class="role">Research Intern</p></div>
+    <div class="timeline-date">Dec 2026 — Present</div>
+  </div>
+  <ul>
+    <li>Studying <strong>recursive self-improvement (RSI)</strong> in large language models.</li>
+  </ul>
+</div>
+
+<div class="timeline-item">
+  <div class="experience-header">
     <div class="company-logo company-logo--bytedance"><img src="{{ site.baseurl }}/images/bytedance-logo.png" alt="ByteDance logo" loading="lazy" /></div>
     <div class="experience-heading"><h3>ByteDance · Douyin Live</h3><p class="role">Large Language Model Algorithm Intern · Beijing</p><p class="mentor">Mentor: Shihong Deng</p></div>
-    <div class="timeline-date">Jun 2026 — Present</div>
+    <div class="timeline-date">Jun 2026 — Dec 2026</div>
   </div>
   <ul>
     <li><strong>Image2Three.js data and SFT:</strong> designed an agent-driven data pipeline and produced 100K+ high-quality module examples; conducted MTP-SFT with ms-swift to improve complex structural reasoning and generation-path planning.</li>
