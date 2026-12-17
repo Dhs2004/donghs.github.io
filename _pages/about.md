@@ -17,7 +17,7 @@ author_profile: true
   </div>
   <div class="intro-facts">
     <span><strong>Research</strong> Agentic RL</span>
-    <span><strong>WHU</strong> Top 5%</span>
+    <span><strong>中国科大</strong> 博士在读</span>
     <span><strong>蚂蚁技术研究院</strong> RSI</span>
   </div>
   <model-viewer class="hero-mech-trick" src="{{ site.baseurl }}/models/gundam-boxer.glb" alt="可交互的高达拳击机器人三维模型" camera-controls disable-pan auto-rotate auto-rotate-delay="900" rotation-per-second="10deg" interaction-prompt="none" shadow-intensity="1" shadow-softness=".85" exposure="1.05" tone-mapping="neutral" autoplay animation-name="idle" animation-crossfade-duration="180" data-idle-animation="idle" data-action-animation="boxing_combo" data-action-label="拳击连招" data-busy-label="连招中…">
@@ -27,7 +27,9 @@ author_profile: true
 
 ## About Me
 
-你好，我是 **董浩森（Haosen Dong）**，目前在**蚂蚁技术研究院**实习，研究大语言模型的递归自我改进（RSI）。我毕业于[武汉大学](https://www.whu.edu.cn/)计算机学院，获得计算机科学与技术工学学士学位，GPA **3.91/4.00（Top 5%）**。
+你好，我是 **董浩森（Haosen Dong）**，现为[中国科学技术大学计算机科学与技术学院](https://cs.ustc.edu.cn/)博士研究生，同时在**蚂蚁技术研究院**实习，研究大语言模型的递归自我改进（RSI）。
+
+我本科就读于[武汉大学](https://www.whu.edu.cn/)计算机学院，获得计算机科学与技术专业工学学士学位，GPA **3.91/4.00（Top 5%）**。
 
 我的研究兴趣集中在 **Agentic Reinforcement Learning、Multimodal Large Language Models 和 3D Generation**。我尤其关注稀疏奖励下的长程信用分配、外部技能内化、多模态推理一致性，以及如何构造真正符合人类偏好的奖励信号。
 
@@ -146,7 +148,8 @@ author_profile: true
 
 ## 📖 Education
 
-- **2022.09 — 2026.06**，武汉大学，计算机学院，计算机科学与技术，武汉。
+- **中国科学技术大学**，计算机科学与技术学院，博士在读。
+- **武汉大学**，计算机学院，计算机科学与技术专业，工学学士（2022.09 — 2026.06）。
   - 期间受到涂志刚老师的指导。
   - GPA 3.91/4.00，专业 Top 5%。
   - 国家奖学金、甲等奖学金、乙等奖学金、金山助学金。
