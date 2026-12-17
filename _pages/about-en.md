@@ -75,7 +75,7 @@ I am open to research and engineering collaborations in post-training, Agent RL,
   <div class="research-copy">
     <div class="publication-meta"><span class="venue-badge venue-badge--accepted">AAAI 2027</span><span>First Author · Accepted</span></div>
     <h3>SkillG: Skill-Gap Guided Reinforcement Learning for Skill-Free Long-Horizon Language Agents</h3>
-    <p><strong>Haosen Dong</strong> et al.</p>
+    <p><strong>Haosen Dong</strong>, Muyang Yan, Jiaxin Guo, Bo Xv, Lei Gao, Pan Peng</p>
     <p>SkillG measures step-level dependence using the token-mean log-probability gap between skill-conditioned and skill-free contexts. Positive-gap credit assignment and a warmup–adaptive reduction–cooldown curriculum transfer guided exploration into skill-free execution.</p>
     <div class="metric-row"><span>ALFWorld</span><span>Search-QA</span><span>WebShop</span><span>Skill-Free Evaluation</span></div>
   </div>

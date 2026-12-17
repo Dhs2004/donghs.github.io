@@ -69,7 +69,7 @@ author_profile: true
   <div class="research-copy">
     <div class="publication-meta"><span class="venue-badge venue-badge--accepted">AAAI 2027</span><span>第一作者 · 已录用</span></div>
     <h3>SkillG: Skill-Gap Guided Reinforcement Learning for Skill-Free Long-Horizon Language Agents</h3>
-    <p><strong>Haosen Dong</strong> et al.</p>
+    <p><strong>Haosen Dong</strong>, Muyang Yan, Jiaxin Guo, Bo Xv, Lei Gao, Pan Peng</p>
     <p>通过同一动作在有 Skill 与无 Skill 上下文中的 token-mean log-probability 差异度量 step-level 依赖，并结合正向 gap 信用分配与“预热—自适应削减—无技能冷却”课程学习，将技能引导探索迁移为无技能执行能力。</p>
     <div class="metric-row"><span>ALFWorld</span><span>Search-QA</span><span>WebShop</span><span>Skill-Free Evaluation</span></div>
   </div>
