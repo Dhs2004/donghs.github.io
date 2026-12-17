@@ -57,33 +57,39 @@ author_profile: true
 <small>* 共同第一作者 · † 通讯作者</small>
 
 <div class="research-card has-figure" id="egas">
-  <div class="research-figure"><a href="{{ site.baseurl }}/images/egas-method.webp"><img src="{{ site.baseurl }}/images/egas-method.webp" alt="EGAS 利用经验池选择动作并训练策略的方法图" loading="lazy" /></a></div>
-  <div class="research-copy">
+  <div class="research-header">
     <div class="publication-meta"><span class="venue-badge venue-badge--accepted">ICLR 2027</span><span>共同第一作者 · 已录用</span></div>
     <h3>Generate Multiple Actions, Execute One: Experience-Guided Action Selection for LLM Agent Reinforcement Learning</h3>
     <p>Jiaxin Guo<sup>*</sup>, <strong>Haosen Dong</strong><sup>*</sup>, Chenxu Zhang, Muyang Yan, Run Liu, Xielyu Ni, Xin Peng, Xiaoming Wu, Zhen Dong</p>
+  </div>
+  <div class="research-figure"><a href="{{ site.baseurl }}/images/egas-method.webp"><img src="{{ site.baseurl }}/images/egas-method.webp" alt="EGAS 利用经验池选择动作并训练策略的方法图" loading="lazy" /></a></div>
+  <div class="research-copy">
     <p>EGAS 根据历史经验判断何时需要生成更多候选动作。智能体只执行其中一个动作，同时从其余候选动作中构造偏好对来训练策略。与 GiGPO 相比，EGAS 在三个环境中的任务成功率提高了 <strong>1.7–7.9 个百分点</strong>，达到 GiGPO 最佳表现所需的训练轨迹减少了 <strong>7.3%–25.0%</strong>。</p>
     <div class="metric-row"><span>EGAS</span><span>ALFWorld</span><span>WebShop</span><span>Sokoban</span></div>
   </div>
 </div>
 
 <div class="research-card has-figure">
-  <div class="research-figure"><img src="{{ site.baseurl }}/images/skillg-method.png" alt="SkillG Skill-Gap 引导强化学习方法图" loading="lazy" /></div>
-  <div class="research-copy">
+  <div class="research-header">
     <div class="publication-meta"><span class="venue-badge venue-badge--accepted">AAAI 2027</span><span>第一作者 · 已录用</span></div>
     <h3>SkillG: Skill-Gap Guided Reinforcement Learning for Skill-Free Long-Horizon Language Agents</h3>
     <p><strong>Haosen Dong</strong>, Muyang Yan, Jiaxin Guo, Bo Xv, Lei Gao, Pan Peng</p>
+  </div>
+  <div class="research-figure"><img src="{{ site.baseurl }}/images/skillg-method.png" alt="SkillG Skill-Gap 引导强化学习方法图" loading="lazy" /></div>
+  <div class="research-copy">
     <p>通过同一动作在有 Skill 与无 Skill 上下文中的 token-mean log-probability 差异度量 step-level 依赖，并结合正向 gap 信用分配与“预热—自适应削减—无技能冷却”课程学习，将技能引导探索迁移为无技能执行能力。</p>
     <div class="metric-row"><span>ALFWorld</span><span>Search-QA</span><span>WebShop</span><span>Skill-Free Evaluation</span></div>
   </div>
 </div>
 
 <div class="research-card has-figure">
-  <div class="research-figure"><img src="{{ site.baseurl }}/images/deppo-method.png" alt="DEPPO 双经验池策略优化方法总览图" loading="lazy" /></div>
-  <div class="research-copy">
+  <div class="research-header">
     <div class="publication-meta"><span class="venue-badge venue-badge--accepted">EMNLP 2026 Main Conference</span><span>共同第一作者 · 已录用</span></div>
     <h3>DEPPO: Dual Experience Pool Policy Optimization for Long-Horizon Reinforcement Learning</h3>
     <p><strong>Haosen Dong</strong><sup>*</sup>, Jiaxin Guo<sup>*</sup>, Muyang Yan, Ye Yuan, Mengxi Jia<sup>†</sup>, Hao Sun<sup>†</sup></p>
+  </div>
+  <div class="research-figure"><img src="{{ site.baseurl }}/images/deppo-method.png" alt="DEPPO 双经验池策略优化方法总览图" loading="lazy" /></div>
+  <div class="research-copy">
     <p>提出成功/失败双经验池，在无需 Critic 或过程监督的情况下进行 step-level 信用分配。在 Qwen2.5-7B 上，ALFWorld 平均成功率达到 <strong>95.7%</strong>，WebShop Score/Success 达到 <strong>90.1/84.3</strong>。</p>
     <p class="paper-links"><a href="https://aclanthology.org/2026.emnlp-main.1333/">Paper</a></p>
     <div class="metric-row"><span>ALFWorld 95.7</span><span>WebShop +9.1</span><span>OA 3.5 · Meta 3.5</span></div>
@@ -91,11 +97,13 @@ author_profile: true
 </div>
 
 <div class="research-card has-figure">
-  <div class="research-figure"><img src="{{ site.baseurl }}/images/ded-net-method.png" alt="DED-Net 方法流程图" loading="lazy" /></div>
-  <div class="research-copy">
+  <div class="research-header">
     <div class="publication-meta"><span class="venue-badge">The Visual Computer</span><span>共同第一作者 · 2025</span></div>
     <h3>DED-Net: Multi-Scale Fusion and Illumination-Guided Enhancement for Low-Light Image Restoration</h3>
     <p><strong>Haosen Dong</strong><sup>*</sup>, Shihao Cheng<sup>*</sup>, Tianyou Fang, Jin Chen, Zhigang Tu<sup>†</sup></p>
+  </div>
+  <div class="research-figure"><img src="{{ site.baseurl }}/images/ded-net-method.png" alt="DED-Net 方法流程图" loading="lazy" /></div>
+  <div class="research-copy">
     <p>以多尺度图像特征增强模块估计光照信息，并通过照明引导恢复模块建模不同照明区域间的非局部交互，在控制计算成本的同时提升低光图像的细节恢复质量。</p>
     <p class="paper-links"><a href="https://doi.org/10.1007/s00371-025-03924-7">Paper</a> · <a href="https://github.com/Dhs2004/DED-Net">Code</a></p>
     <div class="metric-row"><span>JCR Q2</span><span>IF 3.0</span><span>SCI 3区</span><span>LOLv1 PSNR 25.87</span></div>
