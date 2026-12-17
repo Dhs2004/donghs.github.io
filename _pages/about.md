@@ -37,6 +37,7 @@ author_profile: true
 
 ## 🔥 News
 
+- **2026.12** — SkillG 被 **AAAI 2027** 录用。
 - **2026.09** — 很荣幸担任 ICLR 2027 审稿人。
 - **2026.08** — DEPPO 被 EMNLP 2026 Main Conference 接收
 - **2026.06** — 加入字节跳动抖音直播部门，开展 Image2Three.js 生成模型后训练，覆盖 SFT、质量建模、偏好优化与强化学习。
@@ -87,7 +88,7 @@ author_profile: true
 <div class="research-card has-figure">
   <div class="research-figure"><img src="{{ site.baseurl }}/images/skillg-method.png" alt="SkillG Skill-Gap 引导强化学习方法图" loading="lazy" /></div>
   <div class="research-copy">
-    <div class="publication-meta"><span class="venue-badge venue-badge--submission">AAAI</span><span>First Author · Submitted</span></div>
+    <div class="publication-meta"><span class="venue-badge venue-badge--accepted">AAAI 2027</span><span>First Author · Accepted</span></div>
     <h3>SkillG: Skill-Gap Guided Reinforcement Learning for Skill-Free Long-Horizon Language Agents</h3>
     <p><strong>Haosen Dong</strong> et al.</p>
     <p>通过同一动作在有 Skill 与无 Skill 上下文中的 token-mean log-probability 差异度量 step-level 依赖，并结合正向 gap 信用分配与“预热—自适应削减—无技能冷却”课程学习，将技能引导探索迁移为无技能执行能力。</p>

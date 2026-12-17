@@ -43,6 +43,7 @@ I am open to research and engineering collaborations in post-training, Agent RL,
 
 ## 🔥 News
 
+- **2026.12** — SkillG was accepted to **AAAI 2027**.
 - **2026.09** — Honored to serve as a reviewer for ICLR 2027.
 - **2026.08** — DEPPO was accepted to the EMNLP 2026 Main Conference.
 - **2026.06** — Joined Douyin Live at ByteDance to work on post-training for Image2Three.js generation, including SFT, reward modeling, preference optimization, and reinforcement learning.
@@ -93,7 +94,7 @@ I am open to research and engineering collaborations in post-training, Agent RL,
 <div class="research-card has-figure">
   <div class="research-figure"><img src="{{ site.baseurl }}/images/skillg-method.png" alt="SkillG method overview" loading="lazy" /></div>
   <div class="research-copy">
-    <div class="publication-meta"><span class="venue-badge venue-badge--submission">AAAI</span><span>First Author · Submitted</span></div>
+    <div class="publication-meta"><span class="venue-badge venue-badge--accepted">AAAI 2027</span><span>First Author · Accepted</span></div>
     <h3>SkillG: Skill-Gap Guided Reinforcement Learning for Skill-Free Long-Horizon Language Agents</h3>
     <p><strong>Haosen Dong</strong> et al.</p>
     <p>SkillG measures step-level dependence using the token-mean log-probability gap between skill-conditioned and skill-free contexts. Positive-gap credit assignment and a warmup–adaptive reduction–cooldown curriculum transfer guided exploration into skill-free execution.</p>
