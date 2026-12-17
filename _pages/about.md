@@ -59,6 +59,7 @@ author_profile: true
   <div class="research-copy">
     <div class="publication-meta"><span class="venue-badge venue-badge--accepted">ICLR 2027</span><span>共同第一作者 · 已录用</span></div>
     <h3>Generate Multiple Actions, Execute One: Experience-Guided Action Selection for LLM Agent Reinforcement Learning</h3>
+    <p>Jiaxin Guo<sup>*</sup>, <strong>Haosen Dong</strong><sup>*</sup>, Chenxu Zhang, Muyang Yan, Run Liu, Xielyu Ni, Xin Peng, Xiaoming Wu, Zhen Dong</p>
     <p>EGAS 根据历史经验判断何时需要生成更多候选动作。智能体只执行其中一个动作，同时从其余候选动作中构造偏好对来训练策略。与 GiGPO 相比，EGAS 在三个环境中的任务成功率提高了 <strong>1.7–7.9 个百分点</strong>，达到 GiGPO 最佳表现所需的训练轨迹减少了 <strong>7.3%–25.0%</strong>。</p>
     <div class="metric-row"><span>EGAS</span><span>ALFWorld</span><span>WebShop</span><span>Sokoban</span></div>
   </div>

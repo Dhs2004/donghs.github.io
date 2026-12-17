@@ -65,6 +65,7 @@ I am open to research and engineering collaborations in post-training, Agent RL,
   <div class="research-copy">
     <div class="publication-meta"><span class="venue-badge venue-badge--accepted">ICLR 2027</span><span>Co-first Author · Accepted</span></div>
     <h3>Generate Multiple Actions, Execute One: Experience-Guided Action Selection for LLM Agent Reinforcement Learning</h3>
+    <p>Jiaxin Guo<sup>*</sup>, <strong>Haosen Dong</strong><sup>*</sup>, Chenxu Zhang, Muyang Yan, Run Liu, Xielyu Ni, Xin Peng, Xiaoming Wu, Zhen Dong</p>
     <p>EGAS uses past outcomes to decide when to generate more candidate actions. The agent executes only one and learns from the others through pairwise preferences. Across ALFWorld, WebShop, and Sokoban, EGAS improved success rates by <strong>1.7–7.9 percentage points</strong> over GiGPO and matched its best observed performance with <strong>7.3–25.0% fewer training trajectories</strong>.</p>
     <div class="metric-row"><span>EGAS</span><span>ALFWorld</span><span>WebShop</span><span>Sokoban</span></div>
   </div>
