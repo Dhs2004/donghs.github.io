@@ -205,33 +205,38 @@ body {
 
 .research-card {
   display: grid;
-  grid-template-columns: minmax(0, 42%) minmax(0, 1fr);
+  grid-template-columns: 26% minmax(0, 1fr);
   align-items: center;
-  gap: 14px 22px;
-  margin: 0 0 20px;
-  padding: 18px 20px;
-  border: 1px solid rgba(17, 63, 92, .1);
-  border-radius: 16px;
-  background: var(--paper);
-  box-shadow: 0 6px 20px rgba(20, 52, 70, .055);
-  transition: transform .22s ease, box-shadow .22s ease;
+  gap: 20px;
+  padding: 15px 0;
+  border-top: 1px solid #dce3e6;
+  scroll-margin-top: 84px;
 }
-.research-card:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(20, 52, 70, .1); }
-.research-header { grid-column: 1 / -1; }
-.research-header h3 { margin: 7px 0 4px; font-family: Georgia, "Times New Roman", serif; font-size: 1.12em; line-height: 1.27; text-wrap: balance; }
-.research-header p { margin: 0; font-size: .85em; line-height: 1.45; color: #536773; }
-.research-header sup { line-height: 0; }
 .research-figure a, .research-figure img { display: block; }
+.research-figure a { cursor: zoom-in; }
 .research-figure img { width: 100%; height: auto; }
-.research-copy p { margin: 0; color: #4f606b; font-size: .9em; line-height: 1.55; }
-.research-copy .paper-links { margin-top: 9px; }
-.paper-links a { display: inline-block; margin-right: 5px; padding: 3px 9px; border-radius: 6px; background: var(--blue-soft); font-size: .86em; font-weight: 800; }
-.publication-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 9px; color: #627682; font-size: .74em; font-weight: 750; line-height: 1.4; letter-spacing: .035em; text-transform: uppercase; }
-.venue-badge { padding: 4px 8px; border-radius: 6px; background: #173f5c; color: #fff; }
-.venue-badge--accepted { background: #b86f2c; box-shadow: 0 5px 13px rgba(184, 111, 44, .18); }
-.venue-badge--submission { background: #586879; }
-.metric-row { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 10px; }
-.metric-row span { padding: 3px 8px; border: 1px solid #dcebed; border-radius: 999px; color: #2e6c76; background: #f2f9f9; font-size: .73em; line-height: 1.4; font-weight: 750; }
+.research-header h3 { margin: 6px 0 4px; font: bold 1.06em/1.24 Georgia, "Times New Roman", serif; text-wrap: balance; }
+.research-header p { margin: 0; color: #536773; font-size: .84em; line-height: 1.4; text-wrap: pretty; }
+.research-header sup { line-height: 0; }
+.publication-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 9px; color: #627682; font-size: .72em; line-height: 1.4; font-weight: 650; }
+.venue-badge { padding: 2px 7px; border-radius: 4px; background: #173f5c; color: white; font-weight: 750; }
+.venue-badge--accepted { background: #a96022; }
+.research-actions { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; margin-top: 4px; }
+.research-actions > a, .research-actions summary { color: var(--blue); font-size: .82em; font-weight: 650; line-height: 1.7; }
+.research-actions summary { width: fit-content; cursor: pointer; }
+.research-actions summary:hover, .research-actions > a:hover { text-decoration: underline; }
+.research-actions .figure-link { display: none; }
+.research-copy[open] { flex-basis: 100%; margin-bottom: 4px; }
+.research-copy p { margin: 6px 0; color: #4f606b; font-size: .88em; line-height: 1.55; }
+.metric-row { display: flex; flex-wrap: wrap; gap: 5px 14px; color: #2e6c76; font-size: .75em; line-height: 1.45; font-weight: 650; }
+
+@media (max-width: 700px) {
+  .research-card { display: block; padding: 13px 0; }
+  .research-figure { display: none; }
+  .research-actions .figure-link { display: inline; }
+  .research-header h3 { font-size: 1.03em; }
+  .research-actions > a, .research-actions summary { line-height: 2; }
+}
 
 .timeline-item {
   position: relative;
@@ -296,9 +301,6 @@ body {
   .intro-lead { font-size: .94em !important; }
   .intro-facts { gap: 9px 17px; }
   .hero-mech-trick { position: relative; right: auto; bottom: auto; width: 100%; height: 230px; margin: 10px 0 -18px; filter: drop-shadow(0 12px 14px rgba(20, 52, 70, .12)); }
-  .research-card { grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 14px; border-radius: 14px; }
-  .research-card:hover { transform: none; }
-  .research-header h3 { font-size: 1.05em; }
   .timeline-item { padding: 18px 18px 18px 22px; }
   .experience-header { grid-template-columns: 70px minmax(0, 1fr); grid-template-areas: "logo heading" "date date"; gap: 11px 13px; padding-bottom: 15px; }
   .company-logo { width: 70px; height: 64px; padding: 6px; }

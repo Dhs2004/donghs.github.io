@@ -63,56 +63,72 @@ I am open to research and engineering collaborations in post-training, Agent RL,
 <small>* Equal contribution · † Corresponding author</small>
 
 <div class="research-card has-figure" id="egas">
+  <div class="research-figure"><a href="{{ site.baseurl }}/images/egas-method.webp"><img src="{{ site.baseurl }}/images/egas-method.webp" alt="EGAS action selection and policy learning with a shared experience pool" loading="lazy" /></a></div>
   <div class="research-header">
     <div class="publication-meta"><span class="venue-badge venue-badge--accepted">ICLR 2027</span><span>Co-first Author · Accepted</span></div>
     <h3>Generate Multiple Actions, Execute One: Experience-Guided Action Selection for LLM Agent Reinforcement Learning</h3>
     <p>Jiaxin Guo<sup>*</sup>, <strong>Haosen Dong</strong><sup>*</sup>, Chenxu Zhang, Muyang Yan, Run Liu, Xielyu Ni, Xin Peng, Xiaoming Wu, Zhen Dong</p>
-  </div>
-  <div class="research-figure"><a href="{{ site.baseurl }}/images/egas-method.webp"><img src="{{ site.baseurl }}/images/egas-method.webp" alt="EGAS action selection and policy learning with a shared experience pool" loading="lazy" /></a></div>
-  <div class="research-copy">
-    <p>EGAS uses past outcomes to decide when to generate more candidate actions. The agent executes only one and learns from the others through pairwise preferences. Across ALFWorld, WebShop, and Sokoban, EGAS improved success rates by <strong>1.7–7.9 percentage points</strong> over GiGPO and matched its best observed performance with <strong>7.3–25.0% fewer training trajectories</strong>.</p>
-    <div class="metric-row"><span>EGAS</span><span>ALFWorld</span><span>WebShop</span><span>Sokoban</span></div>
+    <div class="research-actions">
+      <details class="research-copy">
+        <summary>Abstract</summary>
+        <p>EGAS uses past outcomes to decide when to generate more candidate actions. The agent executes only one and learns from the others through pairwise preferences. Across ALFWorld, WebShop, and Sokoban, EGAS improved success rates by <strong>1.7–7.9 percentage points</strong> over GiGPO and matched its best observed performance with <strong>7.3–25.0% fewer training trajectories</strong>.</p>
+        <div class="metric-row"><span>EGAS</span><span>ALFWorld</span><span>WebShop</span><span>Sokoban</span></div>
+      </details>
+      <a class="figure-link" href="{{ site.baseurl }}/images/egas-method.webp">Figure</a>
+    </div>
   </div>
 </div>
 
 <div class="research-card has-figure">
+  <div class="research-figure"><a href="{{ site.baseurl }}/images/skillg-method.png"><img src="{{ site.baseurl }}/images/skillg-method.png" alt="SkillG method overview" loading="lazy" /></a></div>
   <div class="research-header">
     <div class="publication-meta"><span class="venue-badge venue-badge--accepted">AAAI 2027</span><span>First Author · Accepted</span></div>
     <h3>SkillG: Skill-Gap Guided Reinforcement Learning for Skill-Free Long-Horizon Language Agents</h3>
     <p><strong>Haosen Dong</strong>, Muyang Yan, Jiaxin Guo, Bo Xv, Lei Gao, Pan Peng</p>
-  </div>
-  <div class="research-figure"><img src="{{ site.baseurl }}/images/skillg-method.png" alt="SkillG method overview" loading="lazy" /></div>
-  <div class="research-copy">
-    <p>SkillG measures step-level dependence using the token-mean log-probability gap between skill-conditioned and skill-free contexts. Positive-gap credit assignment and a warmup–adaptive reduction–cooldown curriculum transfer guided exploration into skill-free execution.</p>
-    <div class="metric-row"><span>ALFWorld</span><span>Search-QA</span><span>WebShop</span><span>Skill-Free Evaluation</span></div>
+    <div class="research-actions">
+      <details class="research-copy">
+        <summary>Abstract</summary>
+        <p>SkillG measures step-level dependence using the token-mean log-probability gap between skill-conditioned and skill-free contexts. Positive-gap credit assignment and a warmup–adaptive reduction–cooldown curriculum transfer guided exploration into skill-free execution.</p>
+        <div class="metric-row"><span>ALFWorld</span><span>Search-QA</span><span>WebShop</span><span>Skill-Free Evaluation</span></div>
+      </details>
+      <a class="figure-link" href="{{ site.baseurl }}/images/skillg-method.png">Figure</a>
+    </div>
   </div>
 </div>
 
 <div class="research-card has-figure">
+  <div class="research-figure"><a href="{{ site.baseurl }}/images/deppo-method.png"><img src="{{ site.baseurl }}/images/deppo-method.png" alt="DEPPO method overview" loading="lazy" /></a></div>
   <div class="research-header">
     <div class="publication-meta"><span class="venue-badge venue-badge--accepted">EMNLP 2026 Main Conference</span><span>Co-first Author · Accepted</span></div>
     <h3>DEPPO: Dual Experience Pool Policy Optimization for Long-Horizon Reinforcement Learning</h3>
     <p><strong>Haosen Dong</strong><sup>*</sup>, Jiaxin Guo<sup>*</sup>, Muyang Yan, Ye Yuan, Mengxi Jia<sup>†</sup>, Hao Sun<sup>†</sup></p>
-  </div>
-  <div class="research-figure"><img src="{{ site.baseurl }}/images/deppo-method.png" alt="DEPPO method overview" loading="lazy" /></div>
-  <div class="research-copy">
-    <p>DEPPO introduces dual successful and failed experience pools for step-level credit assignment without a critic or process supervision. With Qwen2.5-7B, it reaches <strong>95.7%</strong> average success on ALFWorld and <strong>90.1/84.3</strong> score/success on WebShop.</p>
-    <p class="paper-links"><a href="https://aclanthology.org/2026.emnlp-main.1333/">Paper</a></p>
-    <div class="metric-row"><span>ALFWorld 95.7</span><span>WebShop +9.1</span><span>OA 3.5 · Meta 3.5</span></div>
+    <div class="research-actions">
+      <details class="research-copy">
+        <summary>Abstract</summary>
+        <p>DEPPO introduces dual successful and failed experience pools for step-level credit assignment without a critic or process supervision. With Qwen2.5-7B, it reaches <strong>95.7%</strong> average success on ALFWorld and <strong>90.1/84.3</strong> score/success on WebShop.</p>
+        <div class="metric-row"><span>ALFWorld 95.7</span><span>WebShop +9.1</span><span>OA 3.5 · Meta 3.5</span></div>
+      </details>
+      <a href="https://aclanthology.org/2026.emnlp-main.1333/">Paper</a>
+      <a class="figure-link" href="{{ site.baseurl }}/images/deppo-method.png">Figure</a>
+    </div>
   </div>
 </div>
 
 <div class="research-card has-figure">
+  <div class="research-figure"><a href="{{ site.baseurl }}/images/ded-net-method.png"><img src="{{ site.baseurl }}/images/ded-net-method.png" alt="DED-Net method overview" loading="lazy" /></a></div>
   <div class="research-header">
     <div class="publication-meta"><span class="venue-badge">The Visual Computer</span><span>Co-first Author · 2025</span></div>
     <h3>DED-Net: Multi-Scale Fusion and Illumination-Guided Enhancement for Low-Light Image Restoration</h3>
     <p><strong>Haosen Dong</strong><sup>*</sup>, Shihao Cheng<sup>*</sup>, Tianyou Fang, Jin Chen, Zhigang Tu<sup>†</sup></p>
-  </div>
-  <div class="research-figure"><img src="{{ site.baseurl }}/images/ded-net-method.png" alt="DED-Net method overview" loading="lazy" /></div>
-  <div class="research-copy">
-    <p>DED-Net estimates illumination through multi-scale feature enhancement and models non-local interactions across differently illuminated regions, improving detail restoration while maintaining practical computational cost.</p>
-    <p class="paper-links"><a href="https://doi.org/10.1007/s00371-025-03924-7">Paper</a> · <a href="https://github.com/Dhs2004/DED-Net">Code</a></p>
-    <div class="metric-row"><span>JCR Q2</span><span>IF 3.0</span><span>SCI Q3</span><span>LOLv1 PSNR 25.87</span></div>
+    <div class="research-actions">
+      <details class="research-copy">
+        <summary>Abstract</summary>
+        <p>DED-Net estimates illumination through multi-scale feature enhancement and models non-local interactions across differently illuminated regions, improving detail restoration while maintaining practical computational cost.</p>
+        <div class="metric-row"><span>JCR Q2</span><span>IF 3.0</span><span>SCI Q3</span><span>LOLv1 PSNR 25.87</span></div>
+      </details>
+      <a href="https://doi.org/10.1007/s00371-025-03924-7">Paper</a> <a href="https://github.com/Dhs2004/DED-Net">Code</a>
+      <a class="figure-link" href="{{ site.baseurl }}/images/ded-net-method.png">Figure</a>
+    </div>
   </div>
 </div>
 
