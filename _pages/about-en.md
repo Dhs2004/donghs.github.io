@@ -99,9 +99,9 @@ I am open to research and engineering collaborations in post-training, Agent RL,
 <div class="research-card has-figure">
   <div class="research-figure"><a href="{{ site.baseurl }}/images/deppo-method.png"><img src="{{ site.baseurl }}/images/deppo-method.png" alt="DEPPO method overview" loading="lazy" /></a></div>
   <div class="research-header">
-    <div class="publication-meta"><span class="venue-badge venue-badge--accepted">EMNLP 2026 Main Conference</span><span>Co-first Author · Accepted</span></div>
+    <div class="publication-meta"><span class="venue-badge venue-badge--accepted">EMNLP 2026 Main Conference</span><span>First Author · Accepted</span></div>
     <h3>DEPPO: Dual Experience Pool Policy Optimization for Long-Horizon Reinforcement Learning</h3>
-    <p><strong>Haosen Dong</strong><sup>*</sup>, Jiaxin Guo<sup>*</sup>, Muyang Yan, Ye Yuan, Mengxi Jia<sup>†</sup>, Hao Sun<sup>†</sup></p>
+    <p><strong>Haosen Dong</strong>, Jiaxin Guo, Muyang Yan, Ye Yuan, Mengxi Jia<sup>†</sup>, Hao Sun<sup>†</sup></p>
     <div class="research-actions">
       <details class="research-copy">
         <summary>Abstract</summary>
@@ -117,9 +117,9 @@ I am open to research and engineering collaborations in post-training, Agent RL,
 <div class="research-card has-figure">
   <div class="research-figure"><a href="{{ site.baseurl }}/images/ded-net-method.png"><img src="{{ site.baseurl }}/images/ded-net-method.png" alt="DED-Net method overview" loading="lazy" /></a></div>
   <div class="research-header">
-    <div class="publication-meta"><span class="venue-badge">The Visual Computer</span><span>Co-first Author · 2025</span></div>
+    <div class="publication-meta"><span class="venue-badge">The Visual Computer</span><span>First Author · 2025</span></div>
     <h3>DED-Net: Multi-Scale Fusion and Illumination-Guided Enhancement for Low-Light Image Restoration</h3>
-    <p><strong>Haosen Dong</strong><sup>*</sup>, Shihao Cheng<sup>*</sup>, Tianyou Fang, Jin Chen, Zhigang Tu<sup>†</sup></p>
+    <p><strong>Haosen Dong</strong>, Shihao Cheng, Tianyou Fang, Jin Chen, Zhigang Tu<sup>†</sup></p>
     <div class="research-actions">
       <details class="research-copy">
         <summary>Abstract</summary>
